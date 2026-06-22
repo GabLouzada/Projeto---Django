@@ -1,0 +1,66 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Astroworld - Encarte Digital</title>
+    <link rel="stylesheet" href="{% static 'meu_app/style.css' %}?v=1">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="brand">
+                <img src="{% static 'meu_app/astroworld.jpg' %}" alt="Astroworld Logo" class="side-logo">
+            </div>
+            
+            <nav class="tracklist">
+                <p class="track-title">TRACKLIST</p>
+                <ul>
+                    <li><span>01</span> <span class="track-name">STARGAZING</span></li>
+                    <li><span>02</span> <span class="track-name">CAROUSEL</span></li>
+                    <li><span>03</span> <span class="track-name">SICKO MODE</span></li>
+                    <li><span>04</span> <span class="track-name">R.I.P. SCREW</span></li>
+                    <li><span>05</span> <span class="track-name">STOP TRYING TO BE GOD</span></li>
+                    <li><span>06</span> <span class="track-name">NO BYSTANDERS</span></li>
+                    <li><span>07</span> <span class="track-name">SKELETONS</span></li>
+                    <li><span>08</span> <span class="track-name">WAKE UP</span></li>
+                    <li><span>09</span> <span class="track-name">5% TINT</span></li>
+                    <li><span>10</span> <span class="track-name">NC-17</span></li>
+                    <li><span>11</span> <span class="track-name">ASTROTHUNDER</span></li>
+                    <li><span>12</span> <span class="track-name">YOSEMITE</span></li>
+                    <li><span>13</span> <span class="track-name">CAN'T SAY</span></li>
+                    <li><span>14</span> <span class="track-name">WHO? WHAT!</span></li>
+                    <li><span>15</span> <span class="track-name">BUTTERFLY EFFECT</span></li>
+                    <li><span>16</span> <span class="track-name">HOUSTONFORNICATION</span></li>
+                    <li><span>17</span> <span class="track-name">COFFEE BEAN</span></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-nav">
+                <div class="nav-links">
+                    <a href="#">OUTROS ÁLBUNS</a>
+                    <span class="divider">|</span>
+                    <a href="#">EXPLORAR</a>
+                </div>
+            </header>
+
+            <div class="hero">
+                <div class="artist-container">
+                    <img src="{% static 'meu_app/travis.jpeg' %}" alt="Travis Scott" class="artist-img">
+                </div>
+                
+                <div class="album-info">
+                    <p class="artist-name">Travis Scott</p>
+                    <h2 class="album-title">ASTROWORLD</h2>
+                    <p class="album-desc">Recuperado dos arquivos do Setor 7. Uma experiência imersiva de áudio do antigo mundo.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>

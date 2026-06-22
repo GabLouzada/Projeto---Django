@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d; 
+    color: #f0f0f0;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar e Logo */
+.sidebar {
+   width: 20%;
+    min-width: 250px;
+    background-color: #000;
+    padding: 10px 0 10px 20px; 
+    display: flex;
+    flex-direction: column;
+    z-index: 5; 
+}
+
+.side-logo {
+    width: 90%;
+    height: auto;
+    margin: 0 0 10px 0; 
+    border-radius: 4px;
+}
+
+.track-title {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 5px; 
+    opacity: 0.6;
+}
+
+/* Tracklist do sidebar */
+.tracklist ul {
+    list-style: none;
+    margin-top: 0px;
+}
+
+.tracklist li {
+    font-size: 18px; 
+    font-weight: 700;
+    margin-bottom: 12px; 
+    color: #f7b239;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.track-name {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 400;
+    margin-left: -100px; 
+    opacity: 0;
+    transition: all 0.5s ease-out; 
+    white-space: nowrap;
+    text-transform: uppercase;
+}
+
+.tracklist li:hover .track-name {
+    margin-left: 25px; 
+    opacity: 1;
+}
+
+.tracklist li:hover {
+    text-shadow: 0 0 10px rgba(247, 178, 57, 0.5);
+}
+
+.tracklist li span {
+    min-width: 25px; 
+    display: inline-block;
+}
+
+.tracklist li span:first-child {
+    min-width: 50px; 
+    display: inline-block;
+}
+
+/* Área Principal */
+.main-content {
+    flex: 1;
+    position: relative;
+    padding: 0; 
+    background-color: #0d0d0d; 
+    overflow: hidden; 
+}
+
+.top-nav {
+    display: flex;
+    align-items: center; 
+    gap: 15px; 
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 10;
+    padding: 40px;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.top-nav a:hover {
+    color: #f7b239;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh; 
+    position: relative;
+    z-index: 1;
+}
+
+.artist-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 100%; 
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; 
+    z-index: 1; 
+}
+
+.artist-container::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%; 
+    height: 100%;
+    background: linear-gradient(to right, 
+        rgba(0,0,0,1) 0%, 
+        rgba(0,0,0,0.85) 15%, 
+        rgba(0,0,0,0.4) 40%, 
+        rgba(0,0,0,0) 100%
+    );
+    z-index: 2;
+}
+
+.artist-img {
+    height: 100%;
+    width: 100%; 
+    object-fit: cover; 
+    object-position: bottom right; 
+    filter: drop-shadow(10px 10px 20px rgba(0,0,0,0.4));
+}
+
+/* Textos*/
+.album-info {
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+    text-align: right;
+    max-width: 400px;
+    z-index: 10;
+}
+
+.artist-name {
+    font-size: 18px;
+    letter-spacing: 2px;
+    opacity: 0.9; 
+    color: #fff;
+}
+
+.album-title {
+    font-size: 70px;
+    font-family: 'Oswald', sans-serif;
+    line-height: 1.1;
+    color: #f7b239; 
+    margin: 10px 0;
+}
+
+.album-desc {
+    font-size: 14px;
+    opacity: 0.8; 
+    line-height: 1.5;
+    color: #f0f0f0;
+}
+
+.divider {
+    color: #fff;
+    opacity: 0.9; 
+    font-weight: 300;
+    cursor: default; 
+    user-select: none;
+}
